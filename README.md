@@ -4,7 +4,7 @@
 
 An Arduino-based safety prototype that continuously monitors for LPG leaks using an **MQ-2 gas sensor**. When the gas level crosses a set threshold, it sounds a **buzzer**, switches on an **exhaust fan**, and rotates a **servo motor** to demonstrate an automatic regulator shut-off. When the air clears, everything returns to normal on its own.
 
-Built by **Team Tech Dragons** for the **FUSION Hackathon** (Safety & Security · IoT / Embedded).
+Built by **Team Tech Dragons** (Safety & Security · IoT / Embedded).
 
 ---
 
@@ -58,7 +58,6 @@ This project demonstrates an intelligent leak detection and emergency response s
 | SG90 Servo Motor | 1 | Simulated regulator shut-off |
 | Breadboard & jumper wires | – | Connections |
 
-Estimated cost: **about ₹1,250**.
 
 ---
 
@@ -70,7 +69,6 @@ Estimated cost: **about ₹1,250**.
 | Buzzer (+) | `D8` |
 | Fan | `D7` |
 | Servo (signal) | `D13` |
-
 All modules share **5V** and **GND**. Buzzer (−) goes to GND.
 
 > ⚠️ **Fan note:** a DC fan can draw more current than an Arduino pin can supply (max ~20 mA). Drive it through a transistor/MOSFET or a relay module, with a flyback diode for a DC motor. The same applies if the servo draws noticeable current: power it from a stable 5V source with a common GND.
